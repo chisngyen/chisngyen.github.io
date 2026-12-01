@@ -15,7 +15,7 @@ redirect_from:
 
 ## Research interests
 {: .sec-title}
-I am currently doing research in robotics. My goal is to help robots understand what is around them, know where they are, and work out how to act, and whether it is safe to act, when their surroundings change. At PhD level, I would like to go deeper into teams of robots and sensors: when one member quietly sees or performs worse than it appears, adding it can make the whole team worse, and I want to find how a team could learn from evidence how much to trust each member.
+I am currently doing research in robotics, focusing on helping robots perceive their surroundings, localize reliably, and decide how to act safely when conditions change. Later on, if I have the opportunity to pursue a PhD, I hope to go deeper into teams of robots and sensors, where a single member whose perception or performance degrades silently can pull the whole team down, and study how a team can learn from evidence how much to trust each member.
 
 ## Education
 {: .sec-title}
@@ -25,27 +25,18 @@ I am currently doing research in robotics. My goal is to help robots understand 
 ## Research & professional experience
 {: .sec-title}
 * **AI R&D Lead**, Realtime Robotics (RTR), Ho Chi Minh City (February 2026 - Present)  
-  Led research on perception and localization models for robots, and on making them run on the small embedded computers the robots carry.
+  Lead research on perception and localization models for robots, adapting them to run directly on small onboard embedded computers.
 
 * **Research team member**, Team HCMUS_TheFangs, VNUHCM, University of Science (2025 - Present)  
-  Advised by Prof. Long Tran-Thanh (Warwick); mentored by Prof. The Anh Han (Teesside) on LLM agents in game-theoretic settings. B.Sc. thesis with Assoc. Prof. Minh-Triet Tran. Research on robot localization under changing weather, robust visual agents and self-driving-car testing; international competitions and shared tasks.
+  Advised by Prof. Long Tran-Thanh (Warwick); mentored by Prof. The Anh Han (Teesside) on LLM agents in game-theoretic settings. B.Sc. thesis with Assoc. Prof. Minh-Triet Tran. Research on weather-robust robot localization, online learning, and robust visual agents.
 
 * **Freelance Web Developer**, Remote (Canada-based client) (Oct 2025 - Present)
 
 ## Selected honors & awards
 {: .sec-title}
-* **Winner**, FSE-AIWare 2026 Agentic Python Dependency Resolution Competition, team MEMRES
-* **1st Place**, NeurIPS 2025: Mouse vs AI Robust Foraging Competition (both tracks)
-* **1st Place**, NakbaArchiveClassifier Shared Task, NakbaNLP @ LREC 2026
-* **1st Place (x2)**, AbjadNLP Shared Tasks @ EACL 2026
-* **1st Place (tied)**, SemEval-2026 Task 11 Subtask 1
-* **Top 3.3%** (rank 139 of 4,185 teams), NVIDIA Nemotron Model Reasoning Challenge (Kaggle), 2026
-* **Third Prize**, Vietnam Student AI Olympiad (National Round), 2025
-* **2nd Prize**, Vietnam Student AI Olympiad (Regional Round), 2025
-* **2nd Prize**, MMLoSo Language Challenge 2025 (IJCNLP-AACL)
-* **2nd Place**, ALTA 2025 Shared Task (ADE Normalization)
-* **2nd Place**, TRACS @ WASP 2025 (IJCNLP-AACL)
-* **2nd Place** (Top 2/172), Dig4Bio Raman Transfer Learning Challenge (Kaggle), 2025
+* **Winner**, FSE-AIWare 2026 Agentic Python Dependency Resolution Competition, team MEMRES (2026)
+* **1st Place (both tracks)**, NeurIPS 2025 Mouse vs. AI Robust Foraging Competition (2025)
+* **3rd Prize**, Vietnam Student Artificial Intelligence Olympiad, National Round (2025)
 
 ## Service
 {: .sec-title}

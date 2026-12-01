@@ -13,8 +13,6 @@
     - month: Jul
       kind: award
       text: "<b>Winner</b>, FSE-AIWare 2026 Agentic Python Dependency Resolution Competition (MEMRES)."
-    - kind: award
-      text: "<b>1st place</b> in four shared tasks at SemEval-2026 (one tied), LREC 2026 and EACL 2026."
     - month: Feb
       kind: role
       text: "AI R&amp;D Lead at <b>Realtime Robotics</b> since Feb 2026, on perception and localization for robots on embedded hardware."
@@ -22,7 +20,6 @@
   items:
     - month: Dec
       kind: award
-      major: true
       text: "<b>1st place in both tracks</b>, NeurIPS 2025 Mouse vs. AI Robust Foraging Competition."
     - month: Dec
       kind: award

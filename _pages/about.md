@@ -19,9 +19,9 @@ redirect_from:
 
 I'm a final-year B.Sc. student in Artificial Intelligence at <a href="https://hcmus.edu.vn">VNUHCM, University of Science</a> (HCMUS), in the <a href="{{ base_path }}/lab/">Laboratory for Multi-Agent and Trustworthy AI</a> led by Prof. Long Tran-Thanh. Since February 2026 I have been AI R&D Lead at **Realtime Robotics**.
 
-My goal is to help robots understand what is around them, know where they are, and work out how to act, and whether it is safe to act, when their surroundings change, with models light enough to run on the robot itself.
+My goal is to help robots perceive their surroundings, localize reliably, and act safely when conditions change, using models light enough to run directly on the robot.
 
-With my teammates I have **two co-first papers at NeurIPS 2026**, **1st place in both tracks** of the NeurIPS 2025 Mouse vs. AI competition, and a paper in **Interface Focus** (Royal Society).
+With my teammates, I have **two co-first papers at NeurIPS 2026** (Main Track), a paper accepted in **Interface Focus** (Royal Society, Q1), and **1st place in both tracks** of the NeurIPS 2025 Mouse vs. AI competition.
 
 <ul class="hb__links">
   <li><a href="mailto:tcnguyen2365@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a></li>
