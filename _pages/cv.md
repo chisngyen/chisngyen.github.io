@@ -24,7 +24,7 @@ I am currently doing research in robotics. My goal is to help robots understand 
 
 ## Research & professional experience
 {: .sec-title}
-* **AI R&D Lead**, Realtime Robotics (RTR), Ho Chi Minh City (Feb 2026 - Oct 2026)  
+* **AI R&D Lead**, Realtime Robotics (RTR), Ho Chi Minh City (February 2026 - Present)  
   Led research on perception and localization models for robots, and on making them run on the small embedded computers the robots carry.
 
 * **Research team member**, Team HCMUS_TheFangs, VNUHCM, University of Science (2025 - Present)  
