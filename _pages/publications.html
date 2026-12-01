@@ -9,20 +9,29 @@ classes: home-barron
 
 {% include base_path %}
 
-<div class="pl-head">
-  <p class="tl-legend"><span class="tl-key tl-key--paper">First or co-first author</span><span class="tl-key tl-key--role">Co-author</span></p>
+{% assign pubs = site.publications | sort: "date" | reverse %}
+<div class="pl-bar">
+  <span class="pl-summary">14 selected publications shown (19 peer-reviewed in total)</span>
   <a class="pl-scholar" href="{{ site.author.googlescholar }}"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Google Scholar</a>
 </div>
 
-{% assign pubs = site.publications | sort: "date" | reverse %}
 {% for category in site.publication_category %}
-  {% assign group = pubs | where: "category", category[0] %}
+  {% assign key = category[0] %}
+  {% assign group = pubs | where: "category", key %}
   {% if group.size > 0 %}
-    <h2 class="sec-title">{{ category[1].title }} <span class="sec-count">{{ group.size }}</span></h2>
-    <ol class="rs rs--list">
-    {% for post in group %}
-      <li class="rs__item{% unless post.role %} rs__item--co{% endunless %}">{% include pub-card.html compact=true %}</li>
-    {% endfor %}
-    </ol>
+    <h2 class="sec-title{% if forloop.first %} sec-title--first{% endif %}">{{ category[1].title }} <span class="sec-count">{{ group.size }}</span></h2>
+    {% if key == "competition" or key == "workshops" %}
+      <ul class="pl-compact">
+      {% for post in group %}
+        <li>{% include pub-row.html %}</li>
+      {% endfor %}
+      </ul>
+    {% else %}
+      <ul class="pl-list">
+      {% for post in group %}
+        <li>{% include pub-card.html compact=true %}</li>
+      {% endfor %}
+      </ul>
+    {% endif %}
   {% endif %}
 {% endfor %}

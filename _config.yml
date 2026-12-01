@@ -87,12 +87,14 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  journals:
-    title: 'Journal articles'
   conferences:
     title: 'Conference papers'
+  journals:
+    title: 'Journal articles'
   competition:
-    title: 'Competition and shared-task papers'
+    title: 'Competition & challenge tracks'
+  workshops:
+    title: 'Workshop & shared-task papers'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

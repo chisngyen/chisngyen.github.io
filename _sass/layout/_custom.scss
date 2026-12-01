@@ -137,6 +137,7 @@ html[data-theme="dark"] { --pub-link: #9ccbf0; --pub-feat-bg: #2b2a17; --pub-gol
 .tl__year:last-child .tl__items { padding-bottom: 0; }
 .tl__item { position: relative; display: grid; grid-template-columns: 40px 1fr; gap: 8px; margin: 0; padding: 4px 0 4px 20px; }
 .tl__item::before { content: ""; position: absolute; left: -4px; top: 11px; width: 7px; height: 7px; background: var(--tl-c); box-sizing: border-box; }
+.tl__item--role::before, .tl__item--edu::before { background: var(--global-bg-color); border: 1.5px solid var(--tl-c); }
 .tl__item--major::before { left: -6px; top: 9px; width: 11px; height: 11px; }
 .tl__item time { color: var(--pub-muted); font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) {
@@ -171,23 +172,38 @@ html.cvp-lock { overflow: hidden; }
 .ft__links a:hover { color: var(--global-text-color); }
 .ft__copy { font-size: 0.75em; color: var(--pub-muted); }
 
-/* Publications list: same rail, filled marker = first or co-first author */
-.rs__item--co::before { background: var(--global-bg-color); border: 1.5px solid var(--pub-muted); box-sizing: border-box; }
-.rs--list .rs__item::before { top: 18px; }
-.rs__item:last-child { padding-bottom: 0; }
+/* Publications list: 2-tier layout (main cards + compact text rows for competitions/workshops) */
+.sec-title--first { margin-top: 0.5em; }
 .sec-count { margin-left: 8px; font-size: 0.6em; color: var(--pub-muted); font-variant-numeric: tabular-nums; vertical-align: middle; }
-.pl-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; }
-.pl-head .tl-legend { margin: 0; }
+.pl-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; margin: 4px 0 18px; padding-bottom: 12px; border-bottom: 1px solid var(--pub-line); }
+.pl-summary { font-size: 0.86em; color: var(--pub-muted); }
 .pl-scholar { display: inline-flex; align-items: center; gap: 6px; font-size: 0.85em; }
 .pl-scholar i { color: var(--pub-muted); }
+.pl-list { list-style: none; margin: 0; padding: 0; }
+.pl-list > li { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--pub-line); }
+.pl-list > li:first-child { border-top: 0; }
+.pl-list .pub { padding: 14px 10px; }
+.pl-compact { list-style: none; margin: 0; padding: 0; }
+.pl-compact > li { display: grid; grid-template-columns: 98px 1fr; gap: 16px; align-items: baseline; margin: 0; padding: 11px 4px; list-style: none; border-top: 1px solid var(--pub-line); font-size: 0.86em; line-height: 1.48; }
+.pl-compact > li:first-child { border-top: 0; }
+.pl-compact__tag { display: flex; flex-direction: column; align-items: flex-start; }
+.pl-compact__body { min-width: 0; }
+.pl-compact__title { font-weight: 700; line-height: 1.38; }
+.pl-compact__meta { margin-top: 2px; font-size: 0.92em; color: var(--pub-muted); }
+.pl-compact__sub { margin-top: 2px; font-size: 0.92em; color: var(--pub-muted); }
+.pl-compact__award { color: var(--pub-gold); font-weight: 700; }
+.pl-compact__links { margin-top: 2px; font-size: 0.92em; }
+@media (max-width: 640px) {
+  .pl-compact > li { grid-template-columns: 1fr; gap: 4px; }
+}
 #main.home-barron .page__title { font-size: 2.1em; font-weight: 400; letter-spacing: -0.01em; margin-bottom: 12px; }
 
-/* Venue tag: conference filled accent, journal filled ink, competition outlined */
+/* Venue tag: conference filled accent, journal filled ink, competition/workshop outlined */
 .pub__venue { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 4px; }
 .pub__tag { display: inline-flex; align-items: center; height: 20px; padding: 0 6px; border: 1px solid transparent; border-radius: 2px; font-size: 0.82em; font-weight: 700; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .pub__tag--conferences { background: var(--pub-accent); color: #fff; }
 .pub__tag--journals { background: var(--global-text-color); color: var(--global-bg-color); }
-.pub__tag--competition, .pub__tag--preprints { border-color: var(--pub-muted); color: var(--global-text-color); }
+.pub__tag--competition, .pub__tag--workshops, .pub__tag--preprints { border-color: var(--pub-muted); color: var(--global-text-color); }
 html[data-theme="dark"] .pub__tag--conferences { color: #10161b; }
 .pub__meta:empty { display: none; }
 
