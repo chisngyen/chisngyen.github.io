@@ -12,35 +12,64 @@ classes: home-barron
 {% assign lab = site.data.lab %}
 
 <header class="lab-hero">
-  <h1 class="lab-hero__title">{{ lab.name }}</h1>
+  <div class="lab-hero__top">
+    <h1 class="lab-hero__title">{{ lab.name }}</h1>
+    <a class="lab-hero__btn" href="{{ lab.url }}">Official lab page <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+  </div>
   <p class="lab-hero__meta">Faculty of Information Technology, VNUHCM, University of Science &middot; Led by <span class="nowrap">Prof. Long Tran-Thanh</span></p>
-  <p class="lab-hero__link"><a href="{{ lab.url }}">Official lab page <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
 </header>
 
-<h2 class="sec-title">Research</h2>
-<ol class="rs lab-pillars">
-  <li class="rs__item">
-    <span class="rs__thread">Multi-agent foundations</span>
-    <p>Machine learning problems seen through many agents: game-theoretic models of strategic interaction, multi-agent reinforcement learning, and splitting one large task into coordinating parts that stay cheaper and sturdier when compute, data, and connectivity are limited.</p>
-  </li>
-  <li class="rs__item">
-    <span class="rs__thread">Steering black-box foundation models</span>
-    <p>Multi-agent methods that align models reached only through an API with local culture, ethics, and safety rules, without retraining them.</p>
-  </li>
-  <li class="rs__item rs__item--focus">
-    <span class="rs__thread">Reliable learning in real conditions <span class="lab-focus">My focus</span></span>
-    <p>Continual learning, online learning, and robust visual perception under changing conditions. Most of my research in the lab sits here.</p>
-  </li>
-</ol>
+<h2 class="sec-title">Research areas</h2>
+<div class="lab-grid">
+  <article class="lab-pillar">
+    <h3 class="lab-pillar__title">Multi-agent foundations</h3>
+    <p>Game-theoretic models of strategic interaction, multi-agent reinforcement learning, and task decomposition across coordinating agents that remain reliable under tight compute and data budgets.</p>
+  </article>
+  <article class="lab-pillar">
+    <h3 class="lab-pillar__title">Steering black-box models</h3>
+    <p>Multi-agent inference methods that align foundation models accessed only through APIs with local culture, ethics, and safety rules without retraining.</p>
+  </article>
+  <article class="lab-pillar lab-pillar--focus">
+    <h3 class="lab-pillar__title">Reliable learning in real conditions <span class="lab-focus">My focus</span></h3>
+    <p>Continual learning, online streaming learning, and robust visual perception under changing conditions. Most of my research in the lab sits here.</p>
+  </article>
+</div>
 
 <h2 class="sec-title">Members</h2>
+
+<h3 class="pp__label">Lab Lead</h3>
+<a class="lab-lead" href="{{ lab.lead.url }}">
+  <img src="{{ base_path }}/images/people/{{ lab.lead.photo }}" alt="{{ lab.lead.name }}" loading="lazy" width="240" height="300">
+  <div class="lab-lead__body">
+    <span class="pp-m__role">{{ lab.lead.role }}</span>
+    <span class="lab-lead__name">{{ lab.lead.name }}</span>
+    <span class="pp__org">{{ lab.lead.org }}</span>
+  </div>
+</a>
+
 <h3 class="pp__label">Faculty</h3>
-<ul class="pp-m pp-m--2">
-{% for p in lab.faculty %}{% include person-card.html p=p %}{% endfor %}
+<ul class="lab-faculty">
+{% for p in lab.faculty %}
+  <li>
+    <a class="lab-fcard" href="{{ p.url }}">
+      <img src="{{ base_path }}/images/people/{{ p.photo }}" alt="{{ p.name }}" loading="lazy" width="240" height="300">
+      <span class="lab-fcard__text">
+        <span class="lab-fcard__name">{{ p.name }}</span>
+        <span class="pp__org">{{ p.org }}</span>
+      </span>
+    </a>
+  </li>
+{% endfor %}
 </ul>
+
 <h3 class="pp__label">Students</h3>
-<ul class="pp-t pp-t--lab">
+<ul class="lab-students">
 {% for p in lab.students %}
-  <li><a class="pp-t__card pp-t__card--box" href="{{ p.url }}"><img src="{{ base_path }}/images/people/{{ p.photo }}" alt="{{ p.name }}" loading="lazy" width="240" height="300"><span class="pp__name">{{ p.name }}</span></a></li>
+  <li>
+    <a class="lab-scard" href="{{ p.url }}">
+      <img src="{{ base_path }}/images/people/{{ p.photo }}" alt="{{ p.name }}" loading="lazy" width="240" height="300">
+      <span class="lab-scard__name">{{ p.name }}</span>
+    </a>
+  </li>
 {% endfor %}
 </ul>
