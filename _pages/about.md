@@ -17,7 +17,7 @@ redirect_from:
 <h1 class="hb__name">Chi-Nguyen Tran</h1>
 <p class="hb__status">Looking for PhD positions in robotics, Fall 2027</p>
 
-I'm a final-year B.Sc. student in Artificial Intelligence at <a href="https://hcmus.edu.vn">VNUHCM, University of Science</a> (HCMUS), in the <a href="{{ base_path }}/lab/">Laboratory for Multi-Agent and Trustworthy AI</a> led by Prof. Long Tran-Thanh. Since February 2026 I have been AI R&D Lead at **Realtime Robotics**.
+I'm a final-year B.Sc. student in Artificial Intelligence at <a href="https://hcmus.edu.vn">VNUHCM, University of Science</a> (HCMUS), in the <a href="{{ base_path }}/lab/">Laboratory for Multi-Agent and Trustworthy AI</a> led by <span class="nowrap">Prof. Long Tran-Thanh</span>. Since February 2026, I have been AI R&D Lead at **Realtime Robotics**.
 
 My goal is to help robots perceive their surroundings, localize reliably, and act safely when conditions change, using models light enough to run directly on the robot.
 
