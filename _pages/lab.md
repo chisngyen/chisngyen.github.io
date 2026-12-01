@@ -29,8 +29,8 @@ classes: home-barron
     <h3 class="lab-pillar__title">Steering black-box models</h3>
     <p>Multi-agent inference methods that align foundation models accessed only through APIs with local culture, ethics, and safety rules without retraining.</p>
   </article>
-  <article class="lab-pillar lab-pillar--focus">
-    <h3 class="lab-pillar__title">Reliable learning in real conditions <span class="lab-focus">My focus</span></h3>
+  <article class="lab-pillar">
+    <h3 class="lab-pillar__title">Reliable learning in real conditions</h3>
     <p>Continual learning, online streaming learning, and robust visual perception under changing conditions. Most of my research in the lab sits here.</p>
   </article>
 </div>
@@ -38,14 +38,7 @@ classes: home-barron
 <h2 class="sec-title">Members</h2>
 
 <h3 class="pp__label">Lab Lead</h3>
-<a class="lab-lead" href="{{ lab.lead.url }}">
-  <img src="{{ base_path }}/images/people/{{ lab.lead.photo }}" alt="{{ lab.lead.name }}" loading="lazy" width="240" height="300">
-  <div class="lab-lead__body">
-    <span class="pp-m__role">{{ lab.lead.role }}</span>
-    <span class="lab-lead__name">{{ lab.lead.name }}</span>
-    <span class="pp__org">{{ lab.lead.org }}</span>
-  </div>
-</a>
+<div class="lab-lead-wrap"><a class="lab-lead" href="{{ lab.lead.url }}"><img src="{{ base_path }}/images/people/{{ lab.lead.photo }}" alt="{{ lab.lead.name }}" loading="lazy" width="240" height="300"><span class="lab-lead__body"><span class="pp-m__role">{{ lab.lead.role }}</span><span class="lab-lead__name">{{ lab.lead.name }}</span><span class="pp__org">{{ lab.lead.org }}</span></span></a></div>
 
 <h3 class="pp__label">Faculty</h3>
 <ul class="lab-faculty">
