@@ -11,7 +11,7 @@ classes: home-barron
 
 {% assign pubs = site.publications | sort: "date" | reverse %}
 <div class="pl-bar">
-  <span class="pl-summary">14 selected publications shown (19 peer-reviewed in total)</span>
+  <span class="pl-summary">14 selected publications shown ({{ site.data.profile.publications.total_peer_reviewed }} peer-reviewed in total)</span>
   <a class="pl-scholar" href="{{ site.author.googlescholar }}"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Google Scholar</a>
 </div>
 

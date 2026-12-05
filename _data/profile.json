@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-05",
+  "identity": {
+    "name_en": "Chi-Nguyen Tran",
+    "study_period": "Sep 2023 - Oct 2027 (expected)"
+  },
+  "emails": {
+    "public": "tcnguyen2365@gmail.com"
+  },
+  "academics": {
+    "gpa_4": "3.86/4.00",
+    "gpa_10": "9.20/10",
+    "credits": 134,
+    "year3_gpa_10": "9.85/10",
+    "year3_gpa_4": "4.00/4.00"
+  },
+  "phd_target": {
+    "intake_short": "Early 2028",
+    "intake_status_line": "Looking for PhD positions in robotics (Early 2028)"
+  },
+  "publications": {
+    "total_peer_reviewed": 20
+  }
+}

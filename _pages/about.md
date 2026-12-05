@@ -15,16 +15,16 @@ redirect_from:
 <a class="hb__zoom" href="{{ base_path }}/images/profile-large.jpg" data-zoom aria-label="Enlarge photo"><img class="hb__photo" src="{{ base_path }}/images/profile-portrait.jpg" alt="Chi-Nguyen Tran" width="560" height="700"></a>
 <div class="hb__text" markdown="1">
 <h1 class="hb__name">Chi-Nguyen Tran</h1>
-<p class="hb__status">Looking for PhD positions in robotics, Fall 2027</p>
+<p class="hb__status">{{ site.data.profile.phd_target.intake_status_line }}</p>
 
-I'm a final-year B.Sc. student in Artificial Intelligence at <a href="https://hcmus.edu.vn">VNUHCM, University of Science</a> (HCMUS), in the <a href="{{ base_path }}/lab/">Laboratory for Multi-Agent and Trustworthy AI</a> led by <span class="nowrap">Prof. Long Tran-Thanh</span>. Since February 2026, I have been AI R&D Lead at **Realtime Robotics**.
+I'm a final-year B.Sc. student in Artificial Intelligence at <a href="https://hcmus.edu.vn">VNUHCM, University of Science</a> (HCMUS), in the <a href="{{ base_path }}/lab/">Laboratory for Multi-Agent and Trustworthy AI</a> led by <span class="nowrap">Prof. Long Tran-Thanh</span>. Since February 2026, I have been AI R&D Lead at **Realtime Robotics**, working on onboard UAV visual localization and 2.5D mapping/SLAM.
 
-My goal is to help robots perceive their surroundings, localize reliably, and act safely when conditions change, using models light enough to run directly on the robot.
+My research focuses on reliable perception, edge deployment, and trustworthy decision-making for embodied agents and multi-robot systems under changing real-world conditions.
 
-With my teammates, I have **two co-first papers at NeurIPS 2026** (Main Track), a paper accepted in **Interface Focus** (Royal Society, Q1), and **1st place in both tracks** of the NeurIPS 2025 Mouse vs. AI competition.
+With my teammates, I have **five accepted papers at NeurIPS 2026** (four in the Main Track, two co-first), a co-authored article in **Interface Focus** (Royal Society, Q1), and **1st place in both tracks** of the NeurIPS 2025 Mouse vs. AI competition.
 
 <ul class="hb__links">
-  <li><a href="mailto:tcnguyen2365@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a></li>
+  <li><a href="mailto:{{ site.data.profile.emails.public }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a></li>
   <li><a href="{{ base_path }}/files/cv.pdf" data-cv><i class="fa-solid fa-file-lines" aria-hidden="true"></i>CV</a></li>
   <li><a href="{{ site.author.googlescholar }}"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Scholar</a></li>
   <li><a href="{{ site.author.orcid }}"><i class="fa-brands fa-orcid" aria-hidden="true"></i>ORCID</a></li>

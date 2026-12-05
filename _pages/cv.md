@@ -15,20 +15,20 @@ redirect_from:
 
 ## Research interests
 {: .sec-title}
-I am currently doing research in robotics, focusing on helping robots perceive their surroundings, localize reliably, and decide how to act safely when conditions change. Later on, if I have the opportunity to pursue a PhD, I hope to go deeper into teams of robots and sensors, where a single member whose perception or performance degrades silently can pull the whole team down, and study how a team can learn from evidence how much to trust each member.
+My research focuses on reliable perception, edge deployment, and trustworthy decision-making for embodied agents under changing real-world conditions. Previously, I worked on weather-robust aerial geo-localization, lightweight streaming online learning, agents under visual corruption, and autonomous-driving simulation testing. For my PhD, I aim to study trustworthy Embodied AI and VLA policies, 3D/4D spatial representations, and multi-robot coordination that detect silent degradation online and adapt safely on onboard hardware.
 
 ## Education
 {: .sec-title}
-* **B.Sc. in Artificial Intelligence**, VNUHCM, University of Science (HCMUS), Sep 2023 - Oct 2027 (expected)  
-  K23 AI, Faculty of Information Technology. GPA: **9.20/10** (**3.86/4.0**), 134 accumulated credits (official transcript, Oct 2026).
+* **B.Sc. in Artificial Intelligence**, VNUHCM, University of Science (HCMUS), {{ site.data.profile.identity.study_period }}  
+  K23 AI, Faculty of Information Technology. GPA: **{{ site.data.profile.academics.gpa_10 }}** (**{{ site.data.profile.academics.gpa_4 }}**), {{ site.data.profile.academics.credits }} accumulated credits; third-year average: **{{ site.data.profile.academics.year3_gpa_10 }}** ({{ site.data.profile.academics.year3_gpa_4 }}).
 
 ## Research & professional experience
 {: .sec-title}
 * **AI R&D Lead**, Realtime Robotics (RTR), Ho Chi Minh City (February 2026 - Present)  
-  Lead research on perception and localization models for robots, adapting them to run directly on small onboard embedded computers.
+  Lead research on robot perception, onboard 2.5D mapping/SLAM, and embedded deployment on resource-constrained hardware (20 W Jetson Orin NX). Built and transferred a GPS-denied UAV visual localization pipeline validated on a real outdoor flight (4.87 m mean error over 5,978 frames).
 
-* **Research team member**, Team HCMUS_TheFangs, VNUHCM, University of Science (2025 - Present)  
-  Advised by Prof. Long Tran-Thanh (Warwick); mentored by Prof. The Anh Han (Teesside) on LLM agents in game-theoretic settings. B.Sc. thesis with Assoc. Prof. Minh-Triet Tran. Research on weather-robust robot localization, online learning, and robust visual agents.
+* **Research team member**, Laboratory for Multi-Agent and Trustworthy AI (HCMUS_TheFangs), VNUHCM, University of Science (2025 - Present)  
+  Advised by Prof. Long Tran-Thanh (Warwick); Academic and Research Advisor: Assoc. Prof. Minh-Triet Tran (HCMUS); mentored by Prof. The Anh Han (Teesside) on LLM agents in game-theoretic settings. Research on weather-robust robot localization, online streaming learning, and robust visual agents.
 
 * **Freelance Web Developer**, Remote (Canada-based client) (Oct 2025 - Present)
 
