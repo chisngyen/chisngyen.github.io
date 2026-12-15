@@ -12,7 +12,7 @@ redirect_from:
 {% include base_path %}
 
 <div class="hb">
-<a class="hb__zoom" href="{{ base_path }}/images/profile-large.jpg" data-zoom aria-label="Enlarge photo"><img class="hb__photo" src="{{ base_path }}/images/profile-portrait.jpg" alt="Chi-Nguyen Tran" width="560" height="700"></a>
+<a class="hb__zoom" href="{{ base_path }}/images/profile.jpg?v=2" data-zoom aria-label="Enlarge photo"><img class="hb__photo" src="{{ base_path }}/images/profile.jpg?v=2" alt="Chi-Nguyen Tran" width="264" height="330"></a>
 <div class="hb__text" markdown="1">
 <h1 class="hb__name">Chi-Nguyen Tran</h1>
 <p class="hb__status">{{ site.data.profile.phd_target.intake_status_line }}</p>
