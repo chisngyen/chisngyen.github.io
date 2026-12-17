@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-17",
   "identity": {
     "name_en": "Chi-Nguyen Tran",
     "study_period": "Sep 2023 - Oct 2027 (expected)"
@@ -19,6 +19,6 @@
     "intake_status_line": "Looking for PhD positions in robotics (Early 2028)"
   },
   "publications": {
-    "total_peer_reviewed": 20
+    "total_peer_reviewed": 21
   }
 }

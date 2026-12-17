@@ -12,6 +12,6 @@ citation: "Schneider, M., Canzano, J. S., Hou, Y., Peng, J., Deepu, A., Karan, U
 excerpt: "The benchmark paper of the NeurIPS 2025 Mouse vs. AI competition, co-authored with the organizers as a member of the first-place team."
 selected: true
 thread: "Acting on corrupted camera input"
-rank: 3
+rank: 4
 teaser: "t-mouse-vs-ai-bench.jpg"
 ---

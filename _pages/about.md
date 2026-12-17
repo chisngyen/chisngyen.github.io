@@ -21,7 +21,7 @@ I'm a final-year B.Sc. student in Artificial Intelligence at <a href="https://hc
 
 My research focuses on reliable perception, edge deployment, and trustworthy decision-making for embodied agents and multi-robot systems under changing real-world conditions.
 
-With my teammates, I have **five accepted papers at NeurIPS 2026** (four in the Main Track, two co-first), a co-authored article in **Interface Focus** (Royal Society, Q1), and **1st place in both tracks** of the NeurIPS 2025 Mouse vs. AI competition.
+With my teammates, I have **five accepted papers at NeurIPS 2026** (four in the Main Track, two co-first), **one accepted paper at ICLR 2027** (co-first), a co-authored article in **Interface Focus** (Royal Society, Q1), and **1st place in both tracks** of the NeurIPS 2025 Mouse vs. AI competition.
 
 <ul class="hb__links">
   <li><a href="mailto:{{ site.data.profile.emails.public }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a></li>

@@ -2,6 +2,10 @@
 # month is optional; leave it out when the exact month is not on record.
 - year: 2026
   items:
+    - month: Dec
+      kind: paper
+      major: true
+      text: "<b>Paper accepted at ICLR 2027</b> (co-first author): <i>Wasserstein-Barycenter Parts for Robust Visual Retrieval</i>."
     - month: Nov
       kind: paper
       text: "Paper accepted in <b>Interface Focus</b> (Royal Society, Q1 journal)."
